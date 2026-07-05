@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#141E30,#243B55);
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    font-size:45px;
+    margin-bottom:50px;
+    letter-spacing:2px;
+    text-shadow:0 0 10px rgba(255,255,255,0.5);
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.movieBox{
+    width:300px;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.movieBox:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.movieBox h3{
+    color:#222;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:26px;
+    color:#ff9800;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(to right,#ff512f,#dd2476);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:linear-gradient(to right,#2193b0,#6dd5ed);
+    transform:scale(1.05);
+}
+
+#notificationBox{
+    width:70%;
+    margin:50px auto;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+#notificationBox h2{
+    color:#28a745;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+#message{
+    color:#333;
+    font-size:18px;
+    line-height:1.8;
+}

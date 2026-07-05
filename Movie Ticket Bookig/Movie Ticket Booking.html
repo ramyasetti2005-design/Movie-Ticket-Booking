@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="Movie Ticket Booking.css">
+</head>
+
+<body>
+
+<h1>🎬 Movie Ticket Booking</h1>
+
+<div class="container">
+
+    <div class="movieBox">
+        <h3>🎥 Business Man</h3>
+        <p class="price">$450</p>
+        <button onclick="bookTicket({movieName:'Business Man',price:450})">
+            Book Now
+        </button>
+    </div>
+
+    <div class="movieBox">
+        <h3>🍿 Guntur Karam</h3>
+        <p class="price">$350</p>
+        <button onclick="bookTicket({movieName:'Guntur Karam',price:350})">
+            Book Now
+        </button>
+    </div>
+
+    <div class="movieBox">
+        <h3>🔥 Pokiri</h3>
+        <p class="price">$550</p>
+        <button onclick="bookTicket({movieName:'Pokiri',price:550})">
+            Book Now
+        </button>
+    </div>
+
+</div>
+
+<div id="notificationBox">
+    <h2>📢 Latest Booking</h2>
+    <p id="message"></p>
+</div>
+
+<script>
+function bookTicket({movieName, price}) {
+    document.getElementById("message").innerHTML +=
+    "✅ " + movieName + " Ticket Booked | Price : $" + price + "<br><br>";
+}
+</script>
+
+</body>
+</html>
